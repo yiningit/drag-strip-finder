@@ -1,0 +1,41 @@
+# Build output
+build/
+roadgraph
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Test binaries
+# tests/test_graph
+# tests/test_parser
+
+# Large data extracts
+data/*.osm
+data/*.osm.pbf
+data/*.pbf
+!data/tiny.osm
+
+# Debug and profiling output
+*.dSYM/
+core
+core.*
+vgcore.*
+callgrind.out.*
+massif.out.*
+*.log
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cache/
+compile_commands.json
+
+# OS files
+.DS_Store
+Thumbs.db
